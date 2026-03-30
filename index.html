@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerBite - Juicy Burgers Delivered</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-hamburger"></i>
+                <span>Burger<span class="highlight">Bite</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🔥 Hot & Fresh</span>
+                <h1 class="hero-title">
+                    Juicy Burgers <br>
+                    <span class="gradient-text">Delivered to Your Door</span>
+                </h1>
+                <p class="hero-subtitle">Fresh, hot, and made with love. Experience the ultimate burger journey with our handcrafted patties and premium ingredients.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        <i class="fas fa-utensils"></i> Order Now
+                    </a>
+                    <a href="#featured" class="btn btn-secondary">
+                        <i class="fas fa-play-circle"></i> View Menu
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30min</span>
+                        <span class="stat-label">Fast Delivery</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="floating-circle circle-1"></div>
+                    <div class="floating-circle circle-2"></div>
+                    <div class="floating-circle circle-3"></div>
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=600&fit=crop" alt="Delicious Burger" class="hero-burger-img">
+                    <div class="price-tag">
+                        <span class="price">$12.99</span>
+                        <span class="price-label">Starting From</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 60L48 55C96 50 192 40 288 38.3C384 36.7 480 43.3 576 51.7C672 60 768 70 864 68.3C960 66.7 1056 53.3 1152 46.7C1248 40 1344 40 1392 40L1440 40V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0V60Z" fill="#1a1a2e"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Featured Burgers Section -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Specials</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Burgers</span></h2>
+                <p class="section-subtitle">Handpicked favorites that our customers can't get enough of</p>
+            </div>
+            <div class="featured-grid">
+                <!-- Burger Card 1 -->
+                <div class="burger-card" data-category="beef">
+                    <div class="card-badge">Bestseller</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=400&fit=crop" alt="Classic Beef Burger">
+                        <div class="card-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Classic Beef Burger</h3>
+                        <p class="card-description">Juicy beef patty with fresh lettuce, tomato, and our secret sauce</p>
+                        <div class="card-footer">
+                            <span class="card-price">$14.99</span>
+                            <button class="btn-add-cart" onclick="addToCart()">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Card 2 -->
+                <div class="burger-card" data-category="chicken">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1615297928064-24977384d0f9?w=400&h=400&fit=crop" alt="Crispy Chicken Burger">
+                        <div class="card-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Crispy Chicken Burger</h3>
+                        <p class="card-description">Golden fried chicken with coleslaw and honey mustard</p>
+                        <div class="card-footer">
+                            <span class="card-price">$12.99</span>
+                            <button class="btn-add-cart" onclick="addToCart()">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Card 3 -->
+                <div class="burger-card" data-category="zinger">
+                    <div class="card-badge hot">🔥 Spicy</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1619250907577-5a506f961c78?w=400&h=400&fit=crop" alt="Spicy Zinger Burger">
+                        <div class="card-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Spicy Zinger Burger</h3>
+                        <p class="card-description">Fiery chicken patty with jalapeños and spicy mayo</p>
+                        <div class="card-footer">
+                            <span class="card-price">$13.99</span>
+                            <button class="btn-add-cart" onclick="addToCart()">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Card 4 -->
+                <div class="burger-card" data-category="beef">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&h=400&fit=crop" alt="Double Cheese Burger">
+                        <div class="card-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Double Cheese Burger</h3>
+                        <p class="card-description">Two beef patties with triple cheese and pickles</p>
+                        <div class="card-footer">
+                            <span class="card-price">$16.99</span>
+                            <button class="btn-add-cart" onclick="addToCart()">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Card 5 -->
+                <div class="burger-card" data-category="deals">
+                    <div class="card-badge deal">💰 Deal</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=400&h=400&fit=crop" alt="Family Combo Deal">
+                        <div class="card-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Family Combo Deal</h3>
+                        <p class="card-description">4 burgers + 2 large fries + 4 drinks</p>
+                        <div class="card-footer">
+                            <span class="card-price">$39.99</span>
+                            <button class="btn-add-cart" onclick="addToCart()">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Card 6 -->
+                <div class="burger-card" data-category="chicken">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=400&h=400&fit=crop" alt="BBQ Chicken Burger">
+                        <div class="card-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">BBQ Chicken Burger</h3>
+                        <p class="card-description">Grilled chicken with smoky BBQ sauce and onion rings</p>
+                        <div class="card-footer">
+                            <span class="card-price">$13.49</span>
+                            <button class="btn-add-cart" onclick="addToCart()">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Why Choose Us</span>
+                <h2 class="section-title">The BurgerBite <span class="gradient-text">Difference</span></h2>
+                <p class="section-subtitle">We're not just another burger joint - we're a experience</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="feature-title">Fresh Ingredients</h3>
+                    <p class="feature-description">Locally sourced vegetables and premium quality meat delivered fresh daily</p>
+                    <div class="feature-decoration">
+                        <i class="fas fa-carrot"></i>
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">Fast Delivery</h3>
+                    <p class="feature-description">Hot burgers at your doorstep in 30 minutes or it's on us</p>
+                    <div class="feature-decoration">
+                        <i class="fas fa-motorcycle"></i>
+                        <i class="fas fa-stopwatch"></i>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title">Best Taste</h3>
+                    <p class="feature-description">Award-winning recipes crafted by master chefs with passion</p>
+                    <div class="feature-decoration">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-medal"></i>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="feature-title">Affordable Prices</h3>
+                    <p class="feature-description">Premium quality burgers at prices that won't break the bank</p>
+                    <div class="feature-decoration">
+                        <i class="fas fa-tag"></i>
+                        <i class="fas fa-percent"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Explore</span>
+                <h2 class="section-title">Our Full <span class="gradient-text">Menu</span></h2>
+                <p class="section-subtitle">Something for everyone - browse all our delicious options</p>
+            </div>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th-large"></i> All
+                </button>
+                <button class="filter-btn" data-filter="beef">
+                    <i class="fas fa-drumstick-bite"></i> Beef
+                </button>
+                <button class="filter-btn" data-filter="chicken">
+                    <i class="fas fa-drumstick"></i> Chicken
+                </button>
+                <button class="filter-btn" data-filter="zinger">
+                    <i class="fas fa-fire"></i> Zinger
+                </button>
+                <button class="filter-btn" data-filter="deals">
+                    <i class="fas fa-gift"></i> Deals
+                </button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be filtered from featured section -->
+                <div class="menu-item" data-category="beef">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=300&fit=crop" alt="Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <h4>Classic Beef</h4>
+                        <p>Fresh beef patty with veggies</p>
+                        <span class="menu-price">$14.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="chicken">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1615297928064-24977384d0f9?w=300&h=300&fit=crop" alt="Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <h4>Crispy Chicken</h4>
+                        <p>Golden fried chicken delight</p>
+                        <span class="menu-price">$12.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="zinger">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1619250907577-5a506f961c78?w=300&h=300&fit=crop" alt="Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <h4>Spicy Zinger</h4>
+                        <p>For the heat lovers</p>
+                        <span class="menu-price">$13.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="deals">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=300&h=300&fit=crop" alt="Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <h4>Family Deal</h4>
+                        <p>4 burgers + sides + drinks</p>
+                        <span class="menu-price">$39.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="beef">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=300&h=300&fit=crop" alt="Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <h4>Double Cheese</h4>
+                        <p>Triple cheese overload</p>
+                        <span class="menu-price">$16.99</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="chicken">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=300&h=300&fit=crop" alt="Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <h4>BBQ Chicken</h4>
+                        <p>Smoky BBQ perfection</p>
+                        <span class="menu-price">$13.49</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Reviews</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+                <p class="section-subtitle">Don't just take our word for it - hear from our happy customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Best burgers in town! The Classic Beef is absolutely incredible. Fast delivery and always hot when it arrives. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+                        <div class="author-info">
+                            <h4>John Smith</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-badge">Featured Review</div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I've tried burgers all over the city and nothing compares to BurgerBite. The Spicy Zinger is my go-to! The quality is consistently amazing."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Family Combo Deal is perfect for weekend nights with the kids. Great value and everyone loves their burgers. Will order again!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Customer">
+                        <div class="author-info">
+                            <h4>Mike Williams</h4>
+                            <span>Family Man</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="cta-container">
+            <div class="cta-content">
+                <span class="cta-badge">🍔 Limited Time Offer</span>
+                <h2 class="cta-title">Hungry? <span class="highlight">Order Now!</span></h2>
+                <p class="cta-subtitle">Get 20% off your first order with code <strong>FIRST20</strong></p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large">
+                        <i class="fas fa-shopping-bag"></i> Order Now
+                    </a>
+                    <a href="tel:+1234567890" class="btn btn-outline btn-large">
+                        <i class="fas fa-phone"></i> Call Us
+                    </a>
+                </div>
+                <div class="cta-features">
+                    <span><i class="fas fa-check-circle"></i> Free Delivery</span>
+                    <span><i class="fas fa-check-circle"></i> 30 Min Guarantee</span>
+                    <span><i class="fas fa-check-circle"></i> Fresh Quality</span>
+                </div>
+            </div>
+            <div class="cta-image">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&h=500&fit=crop" alt="Burger Combo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-hamburger"></i>
+                        <span>Burger<span class="highlight">Bite</span></span>
+                    </a>
+                    <p class="footer-description">Serving the juiciest burgers in town since 2020. Fresh ingredients, bold flavors, unforgettable taste.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#featured">Featured</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Beef Burgers</a></li>
+                        <li><a href="#">Chicken Burgers</a></li>
+                        <li><a href="#">Zinger Series</a></li>
+                        <li><a href="#">Combo Deals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Burger Street, Food City</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-890</li>
+                        <li><i class="fas fa-envelope"></i> hello@burgerbite.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sun: 10AM - 11PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BurgerBite. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>Added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
